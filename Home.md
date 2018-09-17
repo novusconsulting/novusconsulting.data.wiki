@@ -1,6 +1,6 @@
 ### What is NovusConsulting.Data?
 
-**NovusConsulting.Data** is a C# class library. It contains the following types:
+**NovusConsulting.Data** is a C# .NET Core class library. It contains the following types:
 
 * BaseEntity
 * IDataLayer
