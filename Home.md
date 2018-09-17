@@ -41,3 +41,6 @@
 * ProcessResponseModel
 * ProfileModel
 
+### Where can I get NovusConsulting.Data?
+You can get it via nuget at https://www.nuget.org/packages/NovusConsulting.Data/
+
