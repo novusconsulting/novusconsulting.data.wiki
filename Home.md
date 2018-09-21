@@ -2,10 +2,6 @@
 
 **NovusConsulting.Data** is a C# .NET Core class library. It contains the following types:
 
-* BaseEntity
-* IDataLayer
-* IRepository
-* IUnitOfWork
 * Column
 * EtlExtraction
 * EtlFile
@@ -38,6 +34,10 @@
 * ProcessRequestModel
 * ProcessResponseModel
 * ProfileModel
+* BaseEntity
+* IDataLayer
+* IRepository
+* IUnitOfWork
 
 ## Where can I get NovusConsulting.Data?
 You can get it via nuget at https://www.nuget.org/packages/NovusConsulting.Data/
