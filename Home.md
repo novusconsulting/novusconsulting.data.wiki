@@ -28,8 +28,6 @@
 * BadRequestResponseModel
 * ConfigurationModel
 * DateModel
-* ExtractRequestModel
-* ExtractResponseModel
 * GetModel
 * InternalServerErrorResponseModel
 * LoginModel
