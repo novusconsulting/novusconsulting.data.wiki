@@ -45,6 +45,7 @@
   * NovusConsulting.Data.Models.ProfileModel
 * NovusConsulting.Data.BaseEntity
 * NovusConsulting.Data.IDataLayer
+* NovusConsulting.Data.IEtlLayer
 * NovusConsulting.Data.IRepository
 * NovusConsulting.Data.IUnitOfWork
 
