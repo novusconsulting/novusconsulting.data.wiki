@@ -1,6 +1,6 @@
 ## What is NovusConsulting.Data?
 
-**NovusConsulting.Data** is a C# .NET Core class library. It contains authentication/users/etl related entities. 
+**NovusConsulting.Data** is a C# .NET Core class library. It contains some common authentication/users/etl related entities. 
 
 ## Where can I get NovusConsulting.Data?
 You can get it via nuget at https://www.nuget.org/packages/NovusConsulting.Data/
